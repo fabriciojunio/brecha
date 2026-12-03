@@ -19,6 +19,9 @@
 
   <properties>
     <java.version>21</java.version>
+    <!-- O Boot 4.1.2 traz o Tomcat 11.0.27, com duas CVEs críticas e seis altas
+         corrigidas na 11.0.29 (CVE-2026-116561, CVE-2026-118028 e outras). -->
+    <tomcat.version>11.0.29</tomcat.version>
   </properties>
 
   <dependencies>
